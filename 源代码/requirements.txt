@@ -1,0 +1,4 @@
+# 运行依赖：PySide6 + PDF 解析（其余为标准库）
+PySide6==6.12.1
+pymupdf>=1.24
+pypdf>=4.0
